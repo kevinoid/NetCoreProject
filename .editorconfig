@@ -329,6 +329,9 @@ dotnet_diagnostic.S5034.severity = none
 # Disable "Use PascalCase for named placeholders"
 # Redundant with CA1727
 dotnet_diagnostic.S6678.severity = none
+# Disable "Pass the 'cancellationToken' to this method"
+# Redundant with CA2016
+dotnet_code_quality.S8949.severity = none
 # Disable "Prefix local calls with this"
 # Redundant with IDE0009
 dotnet_diagnostic.SA1101.severity = none
