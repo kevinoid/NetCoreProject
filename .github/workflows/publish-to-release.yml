@@ -1,6 +1,5 @@
 # GitHub Actions workflow to add publish artifacts to a GitHub release
 # https://docs.github.com/actions/reference/workflow-syntax-for-github-actions
-# https://docs.github.com/actions/guides/building-and-testing-python
 
 name: Publish to Release
 
@@ -8,7 +7,6 @@ name: Publish to Release
 # https://github.com/adrienverge/yamllint/issues/158#issuecomment-454313233
 # However, GitHub Actions documentation is consistent in using it unquoted.
 on:   # yamllint disable-line rule:truthy
-  # Publish to PyPI when a GitHub release is published
   release:
     types:
     - published
