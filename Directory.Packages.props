@@ -20,6 +20,13 @@
     <PackageVersion Include="Roslynator.Analyzers" Version="5.0.1" />
     <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.38.0.16364" />
     <PackageVersion Include="StyleCop.Analyzers.Unstable" Version="1.2.0.556" />
+    <!--
+      Pin System.Text.JSON to mitigate CVE-2026-128145:
+      https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+      Until Microsoft.Testing.Extensions.CodeCoverage is updated to use it:
+      https://github.com/microsoft/codecoverage
+      -->
+    <PackageVersion Include="System.Text.Json" Version="10.0.16" />
     <PackageVersion Include="xunit.v3.mtp-v2" Version="4.0.3" />
   </ItemGroup>
 </Project>
